@@ -1,15 +1,15 @@
 <div align="center">
-  <img src="assets/logo-taildrop.svg" width="88" alt="TailDrop">
-  <h1>TailDrop</h1>
+  <img src="assets/logo-taildrop.svg" width="88" alt="TailDrop²">
+  <h1>TailDrop²</h1>
   <p><strong>Send big files to your tailnet in one drag.</strong><br>
   No upload to a cloud you don't own. No 25 MB attachment limit. No "I'll WeTransfer it over."</p>
 </div>
 
 <p align="center">
-  <img src="assets/screenshots/taildrop-team.png" width="440" alt="TailDrop sharing to the tailnet">
+  <img src="assets/screenshots/taildrop-team.png" width="440" alt="TailDrop² sharing to the tailnet">
 </p>
 
-Drag a file onto TailDrop. You get a link back, already on your clipboard. Anyone on your tailnet
+Drag a file onto TailDrop². You get a link back, already on your clipboard. Anyone on your tailnet
 opens it and the download starts — at whatever speed your Tailscale connection runs, straight from
 the machine holding the file.
 
@@ -23,7 +23,7 @@ refuses it. Drive wants everyone signed into the right account. A USB stick mean
 Meanwhile you already have a private network with every machine and teammate on it — the file could
 simply move.
 
-That is the whole idea: **your tailnet is already the file-sharing network.** TailDrop is the
+That is the whole idea: **your tailnet is already the file-sharing network.** TailDrop² is the
 plumbing that turns it into a link.
 
 ## Three levels of reach
@@ -49,11 +49,11 @@ who is on each side.
 a contractor with no Tailscale at their end.
 
 <p align="center">
-  <img src="assets/screenshots/taildrop-public.png" width="440" alt="TailDrop public sharing tab">
+  <img src="assets/screenshots/taildrop-public.png" width="440" alt="TailDrop² public sharing tab">
 </p>
 
 > **Public needs a paid Tailscale plan.** Funnel is not available on Starter, and it also needs the
-> `funnel` nodeAttr granted to the serving node. TailDrop verifies both and refuses clearly, rather
+> `funnel` nodeAttr granted to the serving node. TailDrop² verifies both and refuses clearly, rather
 > than handing you a link that quietly 404s.
 
 ## Built for not leaving a mess
@@ -61,7 +61,7 @@ a contractor with no Tailscale at their end.
 - **Links expire by themselves.** 24 hours by default, one hour for public. No cleanup chore, no
   files living forever on a server you forgot about.
 - **The store is capped at 5 GB.** Past the ceiling, the oldest shares are revoked to make room and
-  TailDrop says which ones went.
+  TailDrop² says which ones went.
 - **Nothing is really copied.** On APFS the local store uses copy-on-write clones: instant, and
   near-zero disk until the original changes.
 - **One file per link.** The token URL points at the file itself, so there is no directory to browse
@@ -72,7 +72,7 @@ a contractor with no Tailscale at their end.
 
 **The app** — a small floating window. Drag files in, see what's live, copy or revoke with a click.
 
-**Finder** — right-click any file → Quick Actions → Send with TailDrop. The link lands on your
+**Finder** — right-click any file → Quick Actions → Send with TailDrop². The link lands on your
 clipboard and a notification confirms it.
 
 **The terminal**
@@ -155,7 +155,7 @@ forward ports or open tunnels.
 
 ## Not affiliated with Tailscale
 
-TailDrop is an independent tool that drives the `tailscale` CLI. It is not made, endorsed or
+TailDrop² is an independent tool that drives the `tailscale` CLI. It is not made, endorsed or
 supported by Tailscale Inc. The mark echoes the shape language of a tailnet — a grid of nodes — but
 is its own design, and "Tailscale" is their trademark, used here only to say what this works with.
 

@@ -1,4 +1,4 @@
-// TailDrop — drag files in, get tailnet links out.
+// TailDrop² — drag files in, get tailnet links out.
 //
 // The window is a drop target. Each drop shells out to `tnshare`, which does the
 // real work (clone or upload, mint a token, publish over Tailscale Serve) and the
@@ -495,7 +495,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     /// off-screen, so poll briefly for it and park it somewhere visible.
     private func placeWindow(attempt: Int) {
         guard attempt < 25 else { return }
-        guard let window = NSApp.windows.first(where: { $0.title == "TailDrop" }) else {
+        guard let window = NSApp.windows.first(where: { $0.title == "TailDrop²" }) else {
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) {
                 self.placeWindow(attempt: attempt + 1)
             }
@@ -532,7 +532,7 @@ struct TailDropApp: App {
     @StateObject private var store = Store()
 
     var body: some Scene {
-        Window("TailDrop", id: "main") {
+        Window("TailDrop²", id: "main") {
             ContentView()
                 .environmentObject(store)
                 .onAppear { delegate.store = store }
