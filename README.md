@@ -6,6 +6,15 @@
 </div>
 
 <p align="center">
+  <a href="https://github.com/webdevs-net/taildrop/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/webdevs-net/taildrop?style=flat-square"></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue?style=flat-square"></a>
+  <img alt="macOS 14+ on Apple silicon" src="https://img.shields.io/badge/macOS-14%2B%20·%20Apple%20silicon-black?style=flat-square&logo=apple">
+  <img alt="Linux server optional" src="https://img.shields.io/badge/server-Linux%20(optional)-555?style=flat-square&logo=linux&logoColor=white">
+</p>
+
+<p align="center"><a href="#install"><strong>Install in a minute</strong></a> · <a href="#why-not-tailscales-built-in-taildrop">Why not Tailscale's Taildrop?</a> · <a href="#three-ways-to-use-it">How to use it</a></p>
+
+<p align="center">
   <img src="assets/screenshots/taildrop-team.png" width="440" alt="TailDrop² sharing to the tailnet">
 </p>
 
@@ -25,6 +34,22 @@ simply move.
 
 That is the whole idea: **your tailnet is already the file-sharing network.** TailDrop² is the
 plumbing that turns it into a link.
+
+## Why not Tailscale's built-in Taildrop?
+
+Tailscale's own [Taildrop](https://tailscale.com/kb/1106/taildrop) is great for moving a file between
+**your own** devices, with no setup. It stops there, and that is the gap TailDrop² fills:
+
+| | Tailscale Taildrop | TailDrop² |
+|---|---|---|
+| Send to your own devices | ✅ | ✅ |
+| Send to teammates on the same tailnet | ❌ own devices only | ✅ one link for everyone |
+| Send to someone without Tailscale | ❌ both ends need it | ✅ Public link via Funnel |
+| A link you can paste in chat or email | ❌ push to a device | ✅ copied to your clipboard |
+| Links that expire and can be revoked | — no links | ✅ 24 h / 1 h, revoke anytime |
+| Status | alpha, opt-in per tailnet | 1.0 |
+
+Use both: Taildrop to throw a file at your own phone, TailDrop² when someone else needs it.
 
 ## Three levels of reach
 
