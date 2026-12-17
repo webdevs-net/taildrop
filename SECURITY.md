@@ -1,6 +1,6 @@
 # Security policy
 
-TailDrop moves files across your tailnet and, with Public, onto the internet through Tailscale Funnel, so reports are taken seriously.
+TailDrop² moves files across your tailnet and, with Public, onto the internet through Tailscale Funnel, so reports are taken seriously.
 
 ## Reporting a vulnerability
 

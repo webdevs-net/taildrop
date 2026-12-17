@@ -1,5 +1,5 @@
 #!/bin/bash
-# Builds Drop Stack.app from the single Swift source file.
+# Builds TailDrop.app (shown as TailDrop²) from the single Swift source file.
 set -euo pipefail
 SRC="$(cd "$(dirname "$0")" && pwd)"
 APP="$SRC/build/TailDrop.app"
@@ -24,8 +24,8 @@ cat > "$APP/Contents/Info.plist" <<'PLIST'
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-  <key>CFBundleName</key><string>TailDrop</string>
-  <key>CFBundleDisplayName</key><string>TailDrop</string>
+  <key>CFBundleName</key><string>TailDrop²</string>
+  <key>CFBundleDisplayName</key><string>TailDrop²</string>
   <key>CFBundleIdentifier</key><string>net.webdevs.taildrop</string>
   <key>CFBundleExecutable</key><string>TailDrop</string>
   <key>CFBundlePackageType</key><string>APPL</string>

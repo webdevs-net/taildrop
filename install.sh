@@ -47,10 +47,12 @@ launchctl bootstrap "gui/$UID" "$PLIST"
 
 # Remove the pre-rename items so Finder does not show both.
 rm -rf "$HOME/Library/Services/Send by Tailnet.workflow" \
-       "$HOME/Library/Services/Stop Tailnet Shares.workflow"
+       "$HOME/Library/Services/Stop Tailnet Shares.workflow" \
+       "$HOME/Library/Services/Send with TailDrop.workflow" \
+       "$HOME/Library/Services/Revoke TailDrop Links.workflow"
 
-"$SRC/make-quick-action.sh" "Send with TailDrop" "$SRC/actions/send-with-taildrop.sh"
-"$SRC/make-quick-action.sh" "Revoke TailDrop Links" "$SRC/actions/revoke-taildrop-links.sh"
+"$SRC/make-quick-action.sh" "Send with TailDrop²" "$SRC/actions/send-with-taildrop.sh"
+"$SRC/make-quick-action.sh" "Revoke TailDrop² Links" "$SRC/actions/revoke-taildrop-links.sh"
 /System/Library/CoreServices/pbs -flush >/dev/null 2>&1 || true
 
 echo "Installed. CLI: $APP/bin/tnshare"
